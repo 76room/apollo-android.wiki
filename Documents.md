@@ -1,0 +1,1 @@
+[Презентация на хакатон](https://1drv.ms/p/s!Ai3PPEYqCCH-hKNb7lGAz81VhmbJyg)
